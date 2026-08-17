@@ -13,9 +13,9 @@ interface FilterStore extends FilterOptions {
 const defaultFilters: FilterOptions = {
   make: '',
   minPrice: 0,
-  maxPrice: 100000,
+  maxPrice: 100000000,
   condition: 'all',
-  fuelType: 'all',
+  fuelType: 'hybrid',
 };
 
 export const useFilterStore = create<FilterStore>((set) => ({

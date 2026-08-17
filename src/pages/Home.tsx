@@ -11,7 +11,7 @@ const featuredCars = cars?.slice(0, 3);
   return (
     <div>
     
-      {/* ===== HERO SECTION ===== */}
+      
 {/* ===== HERO SECTION ===== */}
 <section className="relative min-h-screen overflow-hidden">
 
@@ -48,6 +48,7 @@ const featuredCars = cars?.slice(0, 3);
         drop-shadow-2xl
       "
     />
+
 
     {/* TEXT */}
      <motion.p
@@ -107,10 +108,64 @@ const featuredCars = cars?.slice(0, 3);
 
   </div>
 </section>
-      
+      {/* ===== ABOUT SECTION ===== */}
+<motion.section
+id='about'
+  initial={{ opacity: 0, y: 50 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8 }}
+  viewport={{ once: true }}
+  className="py-20 bg-black"
+>
+  <div className="container mx-auto px-4">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      {/* Left Side - Text */}
+      <div>
+        <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          About <span className="text-blue-400">Adebowale Motors</span>
+        </h2>
+        <p className="text-gray-300 text-lg leading-relaxed mb-6">
+          Adebowale Motors is a trusted Nigerian car dealership committed to providing 
+          quality new and used vehicles. We make buying a car simple, transparent, and 
+          stress-free, with a focus on quality, reliability, and customer satisfaction.
+        </p>
+        <div className="flex flex-wrap gap-4">
+          <div className="flex items-center gap-2">
+            <span className="text-blue-400 text-xl">✓</span>
+            <span className="text-gray-300">Quality Assured</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="text-blue-400 text-xl">✓</span>
+            <span className="text-gray-300">Trusted Dealership</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="text-blue-400 text-xl">✓</span>
+            <span className="text-gray-300">Customer Focused</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Right Side - Image */}
+      <div className="relative">
+        <div className="rounded-2xl overflow-hidden shadow-2xl shadow-blue-500/20">
+          <img 
+            src="/src/assets/rico-reynaldi-2o_rxu8morY-unsplash.jpg"
+            alt="Luxury Car"
+            className="w-full h-80 md:h-96 object-cover hover:scale-105 transition-transform duration-700"
+          />
+        </div>
+        {/* Decorative accent */}
+        <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-blue-500/20 rounded-full blur-2xl"></div>
+        <div className="absolute -top-4 -left-4 w-24 h-24 bg-blue-500/20 rounded-full blur-2xl"></div>
+      </div>
+    </div>
+  </div>
+</motion.section>
 
       {/* FEATURED CARS */}
-      <section className="py-16 bg-gray-900">
+      <section
+      id='services'
+       className="py-16 bg-gray-900">
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 50 }}
