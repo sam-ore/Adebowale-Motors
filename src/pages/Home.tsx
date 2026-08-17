@@ -39,10 +39,10 @@ const featuredCars = cars?.slice(0, 3);
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.8 }}
       className="
-        w-[230px]
-        sm:w-[280px]
-        md:w-[340px]
-        lg:w-[390px]
+        w-57.5
+        sm:w-70
+        md:w-85
+        lg:w-97.5
         h-auto
         object-contain
         drop-shadow-2xl
