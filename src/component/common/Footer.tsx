@@ -7,16 +7,16 @@ const Footer = () => {
   };
 
   const socialLinks = [
-    { name: 'WhatsApp', icon: '💬', href: 'https://wa.me/2348000000000' },
-    { name: 'Phone', icon: '📞', href: 'tel:+2348000000000' },
-    { name: 'Instagram', icon: '📸', href: 'https://instagram.com' },
+    { name: 'WhatsApp', icon: '', href: 'https://wa.me/2348062315868' },
+    { name: 'Phone', icon: '📞', href: 'tel:+2348062315868' },
+    { name: 'Instagram', icon: '', href: 'https://instagram.com' },
     { name: 'Facebook', icon: '👍', href: 'https://facebook.com' },
   ];
 
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Inventory', path: '/inventory' },
-    { name: 'About', path: '/about' },
+    { name: 'About', path: "/#about" },
     { name: 'Contact', path: '/contact' },
   ];
 
@@ -95,11 +95,11 @@ const Footer = () => {
           </p>
 
           <div className="flex items-center gap-4">
-            <Link to="/privacy" className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
+            <Link to='' className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
               Privacy Policy
             </Link>
             <span className="text-gray-600 text-xs">|</span>
-            <Link to="/terms" className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
+            <Link to='' className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
               Terms
             </Link>
             {/* Bottom Section */}
@@ -109,30 +109,19 @@ const Footer = () => {
   </p>
 
   <div className="flex items-center gap-4">
-    <Link to="/privacy" className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
+    <Link to="" className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
       Privacy Policy
     </Link>
     <span className="text-gray-600 text-xs">|</span>
-    <Link to="/terms" className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
+    <Link to="" className="text-gray-500 hover:text-gray-300 text-xs transition-colors">
       Terms
     </Link>
     <span className="text-gray-600 text-xs">|</span>
     <Link to="/admin" className="text-gray-600 hover:text-blue-400 text-xs transition-colors">
       Admin
     </Link>
+
     
-    {/* Back to Top Button */}
-    <motion.button
-      onClick={scrollToTop}
-      whileHover={{ y: -3 }}
-      whileTap={{ scale: 0.95 }}
-      className="ml-2 px-3 py-1 bg-white/5 hover:bg-white/10 rounded-lg text-gray-400 hover:text-white text-xs transition-all duration-300 flex items-center gap-1"
-    >
-      <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 15l7-7 7 7" />
-      </svg>
-      Back to Top
-    </motion.button>
   </div>
 </div>
             

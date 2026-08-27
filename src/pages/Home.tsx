@@ -57,7 +57,7 @@ const featuredCars = cars?.slice(0, 3);
             transition={{ duration: 4, repeat: Infinity, repeatDelay: 2 }}
             className="text-xl md:text-2xl text-blue-400 mb-6 font-light"
           >
-            Luxury & Performance Redefined
+            Luxury & Performance Redefined lorem180
           </motion.p>
 
           <motion.div
@@ -72,7 +72,7 @@ const featuredCars = cars?.slice(0, 3);
               transition={{ delay: 0.8, duration: 0.6 }}
               className="text-lg md:text-xl text-gray-300"
             >
-              🚗 New & Used Cars
+               New & Used Cars
             </motion.p>
             <motion.p
               initial={{ opacity: 0, x: 50 }}
@@ -80,7 +80,7 @@ const featuredCars = cars?.slice(0, 3);
               transition={{ delay: 1.2, duration: 0.6 }}
               className="text-lg md:text-xl text-gray-300"
             >
-              ⭐ Trusted Quality
+               Trusted Quality
             </motion.p>
           </motion.div>
 
@@ -110,7 +110,7 @@ const featuredCars = cars?.slice(0, 3);
 </section>
       {/* ===== ABOUT SECTION ===== */}
 <motion.section
-id='about'
+ id="about"
   initial={{ opacity: 0, y: 50 }}
   whileInView={{ opacity: 1, y: 0 }}
   transition={{ duration: 0.8 }}
@@ -131,15 +131,15 @@ id='about'
         </p>
         <div className="flex flex-wrap gap-4">
           <div className="flex items-center gap-2">
-            <span className="text-blue-400 text-xl">✓</span>
+            <span className="text-blue-400 text-xl">*</span>
             <span className="text-gray-300">Quality Assured</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="text-blue-400 text-xl">✓</span>
+            <span className="text-blue-400 text-xl">*</span>
             <span className="text-gray-300">Trusted Dealership</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="text-blue-400 text-xl">✓</span>
+            <span className="text-blue-400 text-xl">*</span>
             <span className="text-gray-300">Customer Focused</span>
           </div>
         </div>
