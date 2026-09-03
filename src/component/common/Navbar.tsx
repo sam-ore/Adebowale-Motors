@@ -155,8 +155,12 @@ const brandVariants: Variants = {
 
   return (
     <>
-      <nav className={`fixed top-0 left-0 right-0 z-50 ${isHome ? 'bg-transparent' : 'bg-black'} transition-colors duration-300 border-b border-white/5`}>
-        <div className="container mx-auto px-4 py-4 flex justify-between items-center">
+      <nav
+  className={`fixed top-0 left-0 right-0 z-50 w-full overflow-x-hidden ${
+    isHome ? 'bg-transparent' : 'bg-black'
+  } transition-colors duration-300 border-b border-white/5`}
+>
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
           <Link to="/" className="text-2xl font-bold text-white hover:text-blue-400 transition ">
           <img src="/src/assets/ChatGPT_Image_Aug_17__2026__01_57_59_AM-removebg-preview.png" alt="" width={70} />
           </Link>

@@ -25,7 +25,7 @@ const featuredCars = cars?.slice(0, 3);
       backgroundPosition: 'center',
     }}
   >
-    <div className="absolute inset-0 bg-black/75" />
+    <div className="absolute inset-0 bg-[#C09861]/10" />
   </div>
 
   {/* HERO CONTENT */}
@@ -55,7 +55,7 @@ const featuredCars = cars?.slice(0, 3);
             initial={{ opacity: 0 }}
             animate={{ opacity: [0, 1, 1, 0] }}
             transition={{ duration: 4, repeat: Infinity, repeatDelay: 2 }}
-            className="text-xl md:text-2xl text-blue-400 mb-6 font-light"
+            className="text-xl md:text-2xl text-[#C09861] mb-6 font-light"
           >
             Luxury & Performance Redefined lorem180
           </motion.p>
@@ -93,14 +93,14 @@ const featuredCars = cars?.slice(0, 3);
     >
       <Link
         to="/inventory"
-        className="px-8 py-3 bg-blue-600 hover:bg-blue-700 rounded-full font-semibold transition-all hover:scale-105"
-      >
+        className="px-8 py-3 text-[#C09861] border-2 border-[#C09861] hover:bg-[#C09861]/20 rounded-full font-semibold transition-all hover:scale-105"
+      >0
         Browse Cars →
       </Link>
 
       <Link
         to="/contact"
-        className="px-8 py-3 border-2 border-blue-400 hover:bg-blue-400/20 rounded-full font-semibold transition-all hover:scale-105"
+        className="px-8 py-3 border-2 text-[#C09861] hover:bg-[#C09861]/20 rounded-full font-semibold transition-all hover:scale-105"
       >
         Contact Us
       </Link>
@@ -122,7 +122,7 @@ const featuredCars = cars?.slice(0, 3);
       {/* Left Side - Text */}
       <div>
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-          About <span className="text-blue-400">Adebowale Motors</span>
+          About <span className="text-[#C09861]">Adebowale Motors</span>
         </h2>
         <p className="text-gray-300 text-lg leading-relaxed mb-6">
           Adebowale Motors is a trusted Nigerian car dealership committed to providing 
@@ -131,15 +131,15 @@ const featuredCars = cars?.slice(0, 3);
         </p>
         <div className="flex flex-wrap gap-4">
           <div className="flex items-center gap-2">
-            <span className="text-blue-400 text-xl">*</span>
+            <span className="text-[#C09861] text-xl">*</span>
             <span className="text-gray-300">Quality Assured</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="text-blue-400 text-xl">*</span>
+            <span className="text-[#C09861] text-xl">*</span>
             <span className="text-gray-300">Trusted Dealership</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="text-blue-400 text-xl">*</span>
+            <span className="text-[#C09861] text-xl">*</span>
             <span className="text-gray-300">Customer Focused</span>
           </div>
         </div>
@@ -147,7 +147,7 @@ const featuredCars = cars?.slice(0, 3);
 
       {/* Right Side - Image */}
       <div className="relative">
-        <div className="rounded-2xl overflow-hidden shadow-2xl shadow-blue-500/20">
+        <div className="rounded-2xl overflow-hidden shadow-2xl shadow-[#C09861]">
           <img 
             src="/src/assets/rico-reynaldi-2o_rxu8morY-unsplash.jpg"
             alt="Luxury Car"
@@ -175,12 +175,12 @@ const featuredCars = cars?.slice(0, 3);
             className="text-center mb-12"
           >
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-3">
-              Featured <span className="text-blue-400">Vehicles</span>
+              Featured <span className="text-[#C09861]">Vehicles</span>
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
               Explore our selection of premium new and used cars
             </p>
-            <div className="w-20 h-1 bg-blue-500 mx-auto mt-4"></div>
+            <div className="w-20 h-1 bg-[#C09861] mx-auto mt-4"></div>
           </motion.div>
 
           {isLoading ? (
@@ -214,7 +214,7 @@ const featuredCars = cars?.slice(0, 3);
           >
             <Link
               to="/inventory"
-              className="inline-block px-8 py-3 border-2 border-blue-400 text-blue-400 hover:bg-blue-400/10 rounded-full font-semibold transition-all hover:scale-105"
+              className="inline-block px-8 py-3 border-2 border-[#C09861] text-[#C09861] hover:bg-[#C09861]/20 rounded-full font-semibold transition-all hover:scale-105"
             >
               View All Cars →
             </Link>
@@ -233,7 +233,7 @@ const featuredCars = cars?.slice(0, 3);
             className="text-center mb-12"
           >
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-3">
-              Why Choose <span className="text-blue-400">Adebowale Motors</span>
+              Why Choose <span className="text-[#C09861]">Adebowale Motors</span>
             </h2>
             <p className="text-gray-400">We make car buying simple and trustworthy</p>
           </motion.div>
@@ -272,7 +272,7 @@ const featuredCars = cars?.slice(0, 3);
             className="text-center mb-12"
           >
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-3">
-              What Our <span className="text-blue-400">Customers Say</span>
+              What Our <span className="text-[#C09861]">Customers Say</span>
             </h2>
           </motion.div>
 
@@ -300,7 +300,7 @@ const featuredCars = cars?.slice(0, 3);
       </section>
 
       {/* CTA SECTION */}
-      <section className="py-16 bg-linear-to-r from-blue-600 to-blue-800">
+      <section className="py-16 bg-linear-to-r from-[#C09861] to-[#A97A4D]">
         <div className="container mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -317,7 +317,7 @@ const featuredCars = cars?.slice(0, 3);
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/inventory"
-                className="px-8 py-3 bg-white text-blue-600 hover:bg-gray-100 rounded-full font-semibold transition-all hover:scale-105"
+                className="px-8 py-3 bg-white text-[#C09861] hover:bg-gray-100 rounded-full font-semibold transition-all hover:scale-105"
               >
                 Browse Inventory
               </Link>

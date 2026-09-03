@@ -45,7 +45,7 @@ const Inventory = () => {
           className="mb-8"
         >
           <h1 className="text-3xl md:text-4xl font-bold text-white">
-            Our <span className="text-blue-400">Inventory</span>
+            Our <span className="text-[#C09861]">Inventory</span>
           </h1>
           <p className="text-gray-400 mt-2">
             {filteredCars?.length || 0} cars available
@@ -72,7 +72,7 @@ const Inventory = () => {
               onClick={() => setViewMode('list')}
               className={`px-4 py-2 rounded ${
                 viewMode === 'list' 
-                  ? 'bg-blue-600 text-white' 
+                  ? 'bg-[#C09861] text-white' 
                   : 'bg-gray-700 text-gray-400 hover:bg-gray-600'
               }`}
             >
@@ -110,7 +110,7 @@ const Inventory = () => {
             <p className="text-gray-400 text-xl">No cars found matching your filters</p>
             <button 
               onClick={() => window.location.reload()}
-              className="mt-4 text-blue-400 hover:underline"
+              className="mt-4 text-[#C09861] hover:underline"
             >
               Clear filters
             </button>
