@@ -149,7 +149,7 @@ const featuredCars = cars?.slice(0, 3);
       <div className="relative">
         <div className="rounded-2xl overflow-hidden shadow-2xl shadow-[#C09861]">
           <img 
-            src="/src/assets/rico-reynaldi-2o_rxu8morY-unsplash.jpg"
+            src="/rico-reynaldi-2o_rxu8morY-unsplash.jpg"
             alt="Luxury Car"
             className="w-full h-80 md:h-96 object-cover hover:scale-105 transition-transform duration-700"
           />
