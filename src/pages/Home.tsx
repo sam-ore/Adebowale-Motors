@@ -33,7 +33,7 @@ const featuredCars = cars?.slice(0, 3);
 
     {/* LOGO */}
     <motion.img
-      src="/src/assets/ChatGPT_Image_Aug_17__2026__01_57_59_AM-removebg-preview.png"
+      src="public/logo.png"
       alt="Adebowale Motors"
       initial={{ opacity: 0, scale: 0.9 }}
       animate={{ opacity: 1, scale: 1 }}

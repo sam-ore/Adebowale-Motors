@@ -163,7 +163,7 @@ const brandVariants: Variants = {
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
           <Link to="/" className="text-2xl font-bold text-white hover:text-blue-400 transition ">
      <img
-  src="/images/logo.png"
+  src="public/logo.png"
   alt="Adebowale Motors"
   width={70}
 />
