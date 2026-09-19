@@ -63,7 +63,7 @@ const CarDetail = () => {
       <div className="min-h-screen bg-black flex items-center justify-center">
         <div className="text-center">
           <h2 className="text-2xl text-white mb-4">Car not found</h2>
-          <Link to="/inventory" className="text-blue-400 hover:underline">
+          <Link to="/inventory" className="text-[#C09861] hover:underline">
             ← Back to Inventory
           </Link>
         </div>
@@ -79,7 +79,7 @@ const CarDetail = () => {
         {/* Back Button */}
         <Link 
           to="/inventory" 
-          className="inline-flex items-center text-blue-400 hover:text-blue-300 mb-6 transition-colors"
+          className="inline-flex items-center text-[#C09861] hover:text-blue-300 mb-6 transition-colors"
         >
           <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -200,7 +200,7 @@ const CarDetail = () => {
 
               {/* Price */}
               <div className="mb-6">
-                <p className="text-4xl md:text-5xl font-bold text-blue-400">
+                <p className="text-4xl md:text-5xl font-bold text-[#C09861]">
                   ₦{car.price.toLocaleString()}
                 </p>
               </div>
@@ -248,7 +248,7 @@ const CarDetail = () => {
                   <div className="grid grid-cols-2 gap-2">
                     {car.features.map((feature, index) => (
                       <div key={index} className="flex items-center text-gray-300">
-                        <span className="text-blue-400 mr-2">✓</span>
+                        <span className="text-[#C09861] mr-2">✓</span>
                         {feature}
                       </div>
                     ))}

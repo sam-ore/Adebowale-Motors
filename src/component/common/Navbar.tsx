@@ -161,7 +161,7 @@ const brandVariants: Variants = {
   } transition-colors duration-300 border-b border-white/5`}
 >
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-          <Link to="/" className="text-2xl font-bold text-white hover:text-blue-400 transition ">
+          <Link to="/" className="text-2xl font-bold text-white hover:text-[#D4AF37] transition ">
      <img
   src="/logo.png"
   alt="Adebowale Motors"
@@ -171,9 +171,9 @@ const brandVariants: Variants = {
           
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-6">
-            <Link to="/" className="text-white hover:text-blue-400 transition">Home</Link>
-            <Link to="/inventory" className="text-white hover:text-blue-400 transition">Inventory</Link>
-            <Link to="/contact" className="text-white hover:text-blue-400 transition">Contact</Link>
+            <Link to="/" className="text-white hover:text-[#D4AF37]transition">Home</Link>
+            <Link to="/inventory" className="text-white hover:text-[#D4AF37]transition">Inventory</Link>
+            <Link to="/contact" className="text-white hover:text-[#D4AF37]transition">Contact</Link>
           </div>
 
           {/* Hamburger Menu Button - Mobile & Tablet */}
@@ -187,17 +187,17 @@ const brandVariants: Variants = {
               <motion.span
                 variants={topLineVariants}
                 animate={isOpen ? 'open' : 'closed'}
-                className="block w-6 h-0.5 bg-white rounded-full transition-colors group-hover:bg-blue-400"
+                className="block w-6 h-0.5 bg-white rounded-full transition-colors group-hover:bg-[#D4AF37]"
               />
               <motion.span
                 variants={middleLineVariants}
                 animate={isOpen ? 'open' : 'closed'}
-                className="block w-6 h-0.5 bg-white rounded-full transition-colors group-hover:bg-blue-400"
+                className="block w-6 h-0.5 bg-white rounded-full transition-colors group-hover:bg-[#D4AF37]"
               />
               <motion.span
                 variants={bottomLineVariants}
                 animate={isOpen ? 'open' : 'closed'}
-                className="block w-6 h-0.5 bg-white rounded-full transition-colors group-hover:bg-blue-400"
+                className="block w-6 h-0.5 bg-white rounded-full transition-colors group-hover:bg-[#D4AF37]"
               />
             </button>
           </div>
@@ -224,7 +224,7 @@ const brandVariants: Variants = {
               initial="hidden"
               animate="visible"
               exit="exit"
-              className="fixed top-0 right-0 h-full w-95 max-w-[85vw] bg-linear-to-b from-black via-black to-gray-900 z-50 shadow-2xl shadow-blue-500/20 overflow-y-auto"
+              className="fixed top-0 right-0 h-full w-95 max-w-[85vw] bg-linear-to-b from-black via-black to-[#8a7941] z-50 shadow-2xl shadow-text-[#D4AF37] overflow-y-auto"
             >
               {/* Edge Light Sweep */}
               <motion.div
@@ -243,7 +243,7 @@ const brandVariants: Variants = {
                   scaleX: 0,
                   transition: { duration: 0.3 }
                 }}
-                className="absolute top-0 left-0 w-0.5 h-full bg-linear-to-b from-blue-400 via-blue-500 to-blue-400 shadow-[0_0_20px_rgba(59,130,246,0.5)]"
+                className="absolute top-0 left-0 w-0.5 h-full bg-linear-to-b from-[#D4AF37] via-[#D4AF37] to-[#D4AF37] shadow-[0_0_20px_rgba(212,175,55 ,0.5)]"
               />
 
               <div className="flex flex-col h-full p-6 relative">
@@ -256,12 +256,12 @@ const brandVariants: Variants = {
                   className="mb-8 mt-8"
                 >
                   <h2 className="text-3xl font-bold text-white">
-                    Adebowale <span className="text-blue-400">Motors</span>
+                    Adebowale <span className="text-[#D4AF37]">Motors</span>
                   </h2>
                   <p className="text-gray-400 text-sm mt-1 tracking-wider uppercase">
                     Luxury & Performance
                   </p>
-                  <div className="w-12 h-0.5 bg-linear-to-r from-blue-400 to-transparent mt-3"></div>
+                  <div className="w-12 h-0.5 bg-linear-to-r from-[#D4AF37] to-transparent mt-3"></div>
                 </motion.div>
 
                 {/* Navigation Items */}
@@ -282,10 +282,10 @@ const brandVariants: Variants = {
                         >
                           <span className="relative">
                             {item.name}
-                            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
+                            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#D4AF37] transition-all duration-300 group-hover:w-full"></span>
                           </span>
                           <motion.span 
-                            className="ml-auto text-blue-400 opacity-0 group-hover:opacity-100 transition-opacity"
+                            className="ml-auto text-[#D4AF37] opacity-0 group-hover:opacity-100 transition-opacity"
                             initial={{ x: -10 }}
                             whileHover={{ x: 0 }}
                           >
@@ -304,7 +304,7 @@ const brandVariants: Variants = {
                     exit="exit"
                     className="my-6"
                   >
-                    <div className="h-px bg-linear-to-r from-blue-500/30 to-transparent"></div>
+                    <div className="h-px bg-linear-to-r from-[#D4AF37]/30 to-transparent"></div>
                   </motion.div>
 
                   {/* Secondary Items */}
@@ -319,7 +319,7 @@ const brandVariants: Variants = {
                       <Link
                         to="/why-choose-us"
                         onClick={() => setIsOpen(false)}
-                        className="block px-4 py-2 text-sm text-gray-500 hover:text-blue-400 transition-colors"
+                        className="block px-4 py-2 text-sm text-gray-500 hover:text-[#D4AF37] transition-colors"
                       >
                         Why Choose Us
                       </Link>
@@ -328,7 +328,7 @@ const brandVariants: Variants = {
                       <Link
                         to="/faqs"
                         onClick={() => setIsOpen(false)}
-                        className="block px-4 py-2 text-sm text-gray-500 hover:text-blue-400 transition-colors"
+                        className="block px-4 py-2 text-sm text-gray-500 hover:text-[#D4AF37] transition-colors"
                       >
                         FAQs
                       </Link>

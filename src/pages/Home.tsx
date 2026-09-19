@@ -4,6 +4,26 @@ import { useCars } from '../hooks/useCars';
 import CarCard from '../component/cars/CarCard';
 // import CarCard from '../components/cars/CarCard';
 
+// // import CursorGrid from './CursorGrid';
+
+// <div style={{ width: '100%', height: '600px', position: 'relative' }}>
+//   <CursorGrid
+//     cellSize={70}
+//     color="#D946EF"
+//     radius={140}
+//     falloff="smooth"
+//     holdTime={400}
+//     fadeDuration={800}
+//     lineWidth={1.2}
+//     maxOpacity={1}
+//     fillOpacity={0}
+//     gridOpacity={0}
+//     cellRadius={0}
+//     clickPulse
+//     pulseSpeed={600}
+//   />
+// </div>
+
 const Home = () => {
   const { data: cars, isLoading } = useCars();
 const featuredCars = cars?.slice(0, 3);
@@ -19,17 +39,18 @@ const featuredCars = cars?.slice(0, 3);
   <div
     className="absolute inset-0 z-0"
     style={{
+      
       backgroundImage:
         'url(https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80)',
       backgroundSize: 'cover',
       backgroundPosition: 'center',
     }}
   >
-    <div className="absolute inset-0 bg-[#C09861]/10" />
+    <div className="absolute inset-0 bg-black/10" />
   </div>
 
   {/* HERO CONTENT */}
-  <div className="relative z-10 flex flex-col items-center text-center text-white px-4 pt-24 md:pt-28">
+  <div className="relative z-10 flex flex-col items-center text-center te xt-white px-4 pt-24 md:pt-28">
 
     {/* LOGO */}
     <motion.img
@@ -155,8 +176,8 @@ const featuredCars = cars?.slice(0, 3);
           />
         </div>
         {/* Decorative accent */}
-        <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-blue-500/20 rounded-full blur-2xl"></div>
-        <div className="absolute -top-4 -left-4 w-24 h-24 bg-blue-500/20 rounded-full blur-2xl"></div>
+        <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-[#C09861]/20 rounded-full blur-2xl"></div>
+        <div className="absolute -top-4 -left-4 w-24 h-24 bg-[#C09861]/20 rounded-full blur-2xl"></div>
       </div>
     </div>
   </div>

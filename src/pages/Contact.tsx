@@ -48,7 +48,7 @@ const Contact = () => {
           className="text-center mb-12"
         >
           <h1 className="text-3xl md:text-4xl font-bold text-white">
-            Contact <span className="text-blue-400">Us</span>
+            Contact <span className="text-[#C09861]">Us</span>
           </h1>
           <p className="text-gray-400 mt-2">We'd love to hear from you</p>
         </motion.div>
@@ -144,7 +144,7 @@ const Contact = () => {
 
                 <button
                   type="submit"
-                  className="w-full px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-all hover:scale-105"
+                  className="w-full px-6 py-3 bg-[#C09861] hover:bg-blue-700 text-white font-semibold rounded-lg transition-all hover:scale-105"
                 >
                   Send Message →
                 </button>
@@ -167,7 +167,7 @@ const Contact = () => {
                   <span className="text-2xl">📍</span>
                   <div>
                     <p className="text-gray-300 font-semibold">Address</p>
-                    <p className="text-gray-400">Idasa, Ilesa Osun State, Nigeria</p>
+                    <p className="text-gray-400">Alamesia Opposite Opolo Roundabout, Yenagoa Balyesa State</p>
                   </div>
                 </div>
 
@@ -176,7 +176,8 @@ const Contact = () => {
                   <div>
                     <p className="text-gray-300 font-semibold">Phone</p>
                     <p className="text-gray-400">+234 806 231 5868</p>
-                    <p className="text-gray-400">+234 913 322 0496</p>
+                    <p className="text-gray-400">+234 706 944 1323</p>
+                    <p className="text-gray-400">+234 816 647 1323</p>
                   </div>
                 </div>
 

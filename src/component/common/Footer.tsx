@@ -7,10 +7,11 @@ const Footer = () => {
   };
 
   const socialLinks = [
-    { name: 'WhatsApp', icon: '', href: 'https://wa.me/2348062315868' },
+    // {<img src="/NOW.png" alt="" />},
+    { name: 'WhatsApp', icon: '💬', href: 'https://wa.me/2348062315868' },
     { name: 'Phone', icon: '📞', href: 'tel:+2348062315868' },
-    { name: 'Instagram', icon: '', href: 'https://instagram.com' },
-    { name: 'Facebook', icon: '👍', href: 'https://facebook.com' },
+    { name: 'Instagram', icon: '#@#', href: 'https://instagram.com' },
+    { name: 'Facebook', icon: ' ⓕ', href: 'https://facebook.com' },
   ];
 
   const navLinks = [
@@ -34,7 +35,7 @@ const Footer = () => {
           {/* Brand Section */}
           <div className="flex-1">
             <h3 className="text-xl font-bold text-white">
-              Adebowale <span className="text-blue-400">Motors</span>
+              Adebowale <span className="text-[#C09861]">Motors</span>
             </h3>
             <p className="text-gray-400 text-sm font-light tracking-wider">
               Luxury • Performance • Trust
@@ -60,7 +61,7 @@ const Footer = () => {
             {/* Browse Inventory Button */}
             <Link
               to="/inventory"
-              className="ml-2 px-4 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
+              className="ml-2 px-4 py-1.5 bg-[#C09861] hover:bg-[#C09861]/190 text-white text-sm font-medium rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
             >
               Browse Inventory →
             </Link>
