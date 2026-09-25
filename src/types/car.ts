@@ -1,16 +1,19 @@
 export interface Car {
-  id: string;
+  _id: string;
+  id?: string;
   make: string;
   model: string;
   year: number;
   price: number;
   mileage?: number;
   condition: 'new' | 'used';
+  fuelType?: 'petrol' | 'diesel' | 'electric' | 'hybrid';
+  transmission: 'manual' | 'automatic';
   images: string[];
   description: string;
-  fuelType: 'all' | 'petrol' | 'diesel' | 'electric' | 'hybrid';
-  transmission: string
-  features: string[]
+  features?: string[];
+  createdAt?: string;
+  updatedAt?: string;
 }
 
 export interface FilterOptions {
@@ -18,5 +21,17 @@ export interface FilterOptions {
   minPrice: number;
   maxPrice: number;
   condition: 'all' | 'new' | 'used';
-  fuelType: 'all' | 'petrol' | 'diesel' | 'electric' | 'hybrid';
+  minYear?: number;
+  maxYear?: number;
+}
+
+export interface AuthResponse {
+  message: string;
+  token: string;
+  email: string;
+}
+
+export interface CarResponse {
+  message: string;
+  car: Car;
 }

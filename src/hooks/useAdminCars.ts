@@ -1,44 +1,50 @@
-import { useState, useEffect } from 'react';
-import { mockCars } from '../api/cars';
-import type { Car } from '../types/car';
+import { useMutation, useQueryClient } from '@tanstack/react-query';
+import { api } from '../api/client';
+import type {  CarResponse } from '../types/car';
 
-export const useAdminCars = () => {
-  const [cars, setCars] = useState<Car[]>([]);
-  const [loading, setLoading] = useState(true);
+export const useAddCar = () => {
+  const queryClient = useQueryClient();
 
-  useEffect(() => {
-    // Load from localStorage or use mock data
-    const savedCars = localStorage.getItem('adminCars');
-    if (savedCars) {
-      setCars(JSON.parse(savedCars));
-    } else {
-      setCars(mockCars);
-      localStorage.setItem('adminCars', JSON.stringify(mockCars));
-    }
-    setLoading(false);
-  }, []);
+  return useMutation<CarResponse, Error, FormData>({
+    mutationFn: async (formData: FormData) => {
+      const { data } = await api.post<CarResponse>('/cars', formData, {
+        headers: { 'Content-Type': 'multipart/form-data' },
+      });
+      return data;
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['cars'] });
+    },
+  });
+};
 
-  const saveCars = (updatedCars: Car[]) => {
-    setCars(updatedCars);
-    localStorage.setItem('adminCars', JSON.stringify(updatedCars));
-  };
+export const useUpdateCar = () => {
+  const queryClient = useQueryClient();
 
-  const addCar = (car: Omit<Car, 'id'>) => {
-    const newCar = { ...car, id: String(Date.now()) };
-    const updated = [...cars, newCar];
-    saveCars(updated);
-    return newCar;
-  };
+  return useMutation<CarResponse, Error, { id: string; formData: FormData }>({
+    mutationFn: async ({ id, formData }) => {
+      const { data } = await api.put<CarResponse>(`/cars/${id}`, formData, {
+        headers: { 'Content-Type': 'multipart/form-data' },
+      });
+      return data;
+    },
+    onSuccess: (_, variables) => {
+      queryClient.invalidateQueries({ queryKey: ['cars'] });
+      queryClient.invalidateQueries({ queryKey: ['cars', variables.id] });
+    },
+  });
+};
 
-  const updateCar = (updatedCar: Car) => {
-    const updated = cars.map(c => c.id === updatedCar.id ? updatedCar : c);
-    saveCars(updated);
-  };
+export const useDeleteCar = () => {
+  const queryClient = useQueryClient();
 
-  const deleteCar = (id: string) => {
-    const updated = cars.filter(c => c.id !== id);
-    saveCars(updated);
-  };
-
-  return { cars, loading, addCar, updateCar, deleteCar };
+  return useMutation<{ message: string }, Error, string>({
+    mutationFn: async (id: string) => {
+      const { data } = await api.delete<{ message: string }>(`/cars/${id}`);
+      return data;
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['cars'] });
+    },
+  });
 };

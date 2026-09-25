@@ -15,7 +15,7 @@ const defaultFilters: FilterOptions = {
   minPrice: 0,
   maxPrice: 100000000,
   condition: 'all',
-  fuelType: 'hybrid',
+  // fuelType: 'hybrid',
 };
 
 export const useFilterStore = create<FilterStore>((set) => ({
