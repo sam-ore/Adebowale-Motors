@@ -2,15 +2,15 @@ import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useCar } from '../hooks/useCars';
-import { useCars } from '../hooks/useCars';
+// import { useCars } from '../hooks/useCars';
 
 const CarDetail = () => {
   const { id } = useParams<{ id: string }>();
   const { data: car, isLoading, error } = useCar(id || '');
-  const { data: allCars } = useCars();
+  // const { data: allCars } = useCars();
   const [selectedImage, setSelectedImage] = useState(0);
 
-  const relatedCar = allCars?.filter(c => (c._id || c.id) !== id).slice(0, 3) || [];
+  // const relatedCar = allCars?.filter(c => (c._id || c.id) !== id).slice(0, 3) || [];
 
   if (isLoading) {
     return (
